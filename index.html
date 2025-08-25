@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css"></link>
+    <title>Binary Tree Visualization</title>
+  </head>
+  <body>
+
+    <header>
+      
+      <div id="title">Tree Visualizer</div>
+      <label>Array:</label><br />
+      <input type="text" id="array-input" name="array" />
+      <div id="options">
+        <button onclick="treeAndArray()">Binary Tree Visualization</button>
+        <button onclick="heapify()">Max-Heap Visualization</button>
+        <button onclick="createBinarySearchTree()">Binary Search Tree Visualization</button>
+      </div>
+    <div id="traversals">
+    <button onclick="traverse('inorder')">Inorder</button>
+    <button onclick="traverse('preorder')">Preorder</button>
+    <button onclick="traverse('postorder')">Postorder</button>
+    <button onclick="traverse('levelorder')">Level Order</button>
+  </div>
+  <div id="bst-operations">
+  <h3>BST Operations</h3>
+  <input type="number" id="bst-value" placeholder="Enter value" />
+  <button onclick="insertBST()">Insert</button>
+  <button onclick="deleteBST()">Delete</button>
+
+
+</div>
+
+    </header>
+    <div id="container">
+  <div id="visuals">
+    <div id="blurb">
+      <div id="visual-title"></div>
+      <div id="instructions"></div>
+    </div>
+    <div id="binary-tree"></div>
+    <div id="array-visual"></div>
+  </div>
+
+  <!-- Sidebar -->
+  <aside id="sidebar">
+  <h3>Tree Properties</h3>
+  <p><strong>Height:</strong> <span id="tree-height">-</span></p>
+  <p><strong>Diameter:</strong> <span id="tree-diameter">-</span></p>
+
+  <h3>Node Info</h3>
+  <p><strong>Ancestors:</strong> <span id="node-ancestors">Select a node</span></p>
+
+  <h3>Traversals</h3>
+  <p><strong>Inorder:</strong> <span id="inorder-result">-</span></p>
+  <p><strong>Preorder:</strong> <span id="preorder-result">-</span></p>
+  <p><strong>Postorder:</strong> <span id="postorder-result">-</span></p>
+  <p><strong>Level Order:</strong> <span id="levelorder-result">-</span></p>
+</aside>
+
+
+</div>
+    <script src="https://d3js.org/d3.v5.min.js"></script>
+    <script src="./javascript/app.js"></script>
+    <script src="./javascript/heap.js"></script>
+    <script src="./javascript/node.js"></script>
+  </body>
+</html>
